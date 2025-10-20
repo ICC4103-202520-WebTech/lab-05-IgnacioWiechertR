@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  reservation: one
+  service: one
+  quantity: 1
+  used_at: 2025-10-20 12:22:56
+  note: MyString
+
+two:
+  reservation: two
+  service: two
+  quantity: 1
+  used_at: 2025-10-20 12:22:56
+  note: MyString

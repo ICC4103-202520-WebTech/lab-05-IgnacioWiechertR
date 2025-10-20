@@ -1,0 +1,13 @@
+<h1>Rooms</h1>
+
+<ul>
+  <% @rooms.each do |room| %>
+    <li>
+      <%= link_to "#{room.number}", room_path(room) %>
+    </li>
+  <% end %>
+</ul>
+
+<%= link_to "Guests", guests_path %>
+<%= link_to "Reservations", reservations_path %>
+<%= link_to "Services", services_path %>

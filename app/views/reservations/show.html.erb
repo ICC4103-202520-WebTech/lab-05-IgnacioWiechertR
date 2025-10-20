@@ -1,0 +1,11 @@
+<h1><%= @reservation.code %></h1>
+
+<p>guest ID: <%= @reservation.guest_id %></p>
+<p>room ID: <%= @reservation.room_id %></p>
+<p>check_in: <%= @reservation.check_in %></p>
+<p>check_out: <%= @reservation.check_out %></p>
+<p>status: <%= @reservation.status %></p>
+<p>adults: <%= @reservation.adults %></p>
+<p>children: <%= @reservation.children %></p>
+
+<%= link_to "Back to Reservations", reservations_path %>
